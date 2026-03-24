@@ -21,7 +21,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN python3 -m venv /opt/venv
 ENV PATH="/opt/venv/bin:$PATH"
 
-RUN pip install --no-cache-dir numpy
+RUN pip install --no-cache-dir numpy jupyterhub jupyter
 
 WORKDIR /opt
 RUN git clone https://github.com/CRPropa/CRPropa3.git
