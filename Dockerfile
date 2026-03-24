@@ -15,7 +15,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libz-dev \
     libmuparser-dev \
     libhdf5-dev \
-    libpkg-config \
+    pkg-config \
     && rm -rf /var/lib/apt/lists/*
 
 RUN python3 -m venv /opt/venv
